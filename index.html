@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Para ti ❤️</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <main class="card">
+    <h1>ꕤ¡Feliz navidad amor!ꕤ</h1>
+
+<section id="intro">
+  <img src="img/HK.gif" alt="Hello Kitty" class="gif">
+
+  <p class="sub">
+    Quería regalarte algo especial y se me ocurrió hacerte esta pequeña sorpresa.
+    (Justo este año he aprendido a hacer esto xd)
+  </p>
+  <img src="img/gatete.jpg" alt="Gatete" class="foto">
+  <p class="sub">
+    Para descubrir el regalo, solo tienes que introducir una contraseña.
+  </p>
+</section>
+
+
+    <!-- ZONA PASSWORD -->
+    <section id="zonaPassword" class="box">
+      <label for="password" class="label">Contraseña</label>
+      <input
+        type="password"
+        id="password"
+        placeholder="Escribe aquí…"
+        autocomplete="off"
+      />
+
+      <div class="buttons">
+        <button id="btnEntrar">Entrar</button>
+        <button id="btnPista" class="secondary" type="button">Dame una pista</button>
+      </div>
+
+      <p id="mensajeError" class="hint" hidden></p>
+      <p id="pista" class="hint" hidden></p>
+    </section>
+
+    <!-- ZONA SECRETA -->
+    <section id="zonaSecreta" class="box" hidden>
+      <h2 class="title2">WOW que listo eres❤️</h2>
+      <p id="mensajeFinal">
+        (Ahora dale a abrir carta)
+      </p>
+
+     
+      <img src="img/zorro.gif" alt="Sorpresa" class="foto" />
+
+      <div class="buttons">
+        <button id="btnCarta" type="button">Abrir carta</button>
+        <button id="btnReiniciar" class="secondary" type="button">Volver a empezar</button>
+      </div>
+
+      <div id="carta" class="carta" hidden>
+        <p>
+          ˚˚.🎀༘⋆Vale para cualquier skin de Sett y dejes de usar esa skin fea que odias.˚˚.🎀༘⋆
+        </p>
+        <img src="img/sett.webp " alt="Skin Sett" class="foto" />
+        <p>
+            ˚˚.🎀༘⋆Además de un masaje en la espalda (o lo que quieras).˚˚.🎀༘⋆
+        </p>
+        <img src="img/cat.gif" alt="Masaje" class="foto" />
+      </div>
+    </section>
+
+    <footer class="footer">
+      De Sandra(yo) para el mejor novio que jamás tendre ❤️
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
